@@ -148,7 +148,7 @@ Since Exchange Online cannot prevent internal sharing at the platform level, the
 ### Example Automation Flow
 ```
 1. User shares Calendar with colleague (cannot be prevented)
-2. Scheduled audit detects new permission (within 1 hour)
+2. Scheduled audit detects new permission (within 1 day)
 3. Auto-remediation removes the permission
 4. Action logged and user notified
 5. User can request exception through formal process
